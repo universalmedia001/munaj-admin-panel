@@ -1,0 +1,6 @@
+{
+  "name": "MUNAJ Food Ordering Admin Panel",
+  "description": "Professional real-time administration panel for MUNAJ Food Ordering, featuring orders management, menu catalog, customer profiles, live support, analytics, promotions, media library, and website settings connected to Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
